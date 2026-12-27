@@ -422,4 +422,4 @@ The core package defines specific error codes for different failure scenarios:
 
 ## License
 
-ISC License - see the root [LICENSE](../../LICENSE) file for details.
+MIT License with the Commons Clause (no selling) - see the root [LICENSE](../../LICENSE) file for details.

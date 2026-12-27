@@ -330,4 +330,4 @@ yarn lint:fix
 
 ## License
 
-ISC License - see the root [LICENSE](../../LICENSE) file for details.
+MIT License with the Commons Clause (no selling) - see the root [LICENSE](../../LICENSE) file for details.

@@ -26,7 +26,7 @@
         "email": "info@onyxdev.net",
         "url": "https://onyxdev.net"
     },
-    "license": "ISC",
+    "license": "SEE LICENSE IN LICENSE",
     "engines": {
         "node": ">=22.12.0"
     },

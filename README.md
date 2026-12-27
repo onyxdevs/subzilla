@@ -1,7 +1,7 @@
 # SubZilla 🦎
 
 [![CI](https://github.com/onyxdevs/subzilla/actions/workflows/ci.yml/badge.svg)](https://github.com/onyxdevs/subzilla/actions/workflows/ci.yml)
-[![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](LICENSE)
+[![License: MIT + Commons Clause](https://img.shields.io/badge/license-MIT%20%2B%20Commons%20Clause-blue.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/onyxdevs/subzilla?include_prereleases&label=download)](https://github.com/onyxdevs/subzilla/releases/latest)
 
 A powerful subtitle file converter that ensures proper UTF-8 encoding with robust support for Arabic and other languages. SubZilla automatically detects the input file encoding and converts it to UTF-8, making it perfect for fixing subtitle encoding issues. Built with SOLID, YAGNI, KISS, and DRY principles in mind.
@@ -756,7 +756,7 @@ yarn build
 
 ## License 📝
 
-This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License with the Commons Clause - see the [LICENSE](LICENSE) file for details. You may use, modify and share it freely, but not sell it.
 
 ## Support 💪
 

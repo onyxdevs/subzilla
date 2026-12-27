@@ -66,4 +66,4 @@ Tags in use: `[FEAT]`, `[FIX]`, `[TEST]`, `[DOCS]`, `[CHORE]`, `[CI]`.
 | `packages/cli`   | The `subzilla` command                                      |
 | `packages/mac`   | The Electron desktop app                                    |
 
-By contributing you agree that your contribution is licensed under the project's [ISC License](LICENSE).
+By contributing you agree that your contribution is licensed under the project's [licence](LICENSE): MIT with the Commons Clause.
